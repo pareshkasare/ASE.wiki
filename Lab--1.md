@@ -31,5 +31,8 @@ Following are the Burndown charts
 ![Iteration 3](https://github.com/pareshkasare/ASE/blob/master/Lab1/Source/images/Iteration3.PNG)
 
 * Creating a wiki page for the Lab1. (This page is the wiki page). 
+
 * Add the repository from the local repository to GitHub repository keeping them in Sync.
+Repository ASE/Lab1/Source/Images is synced.
+Documentation repository can not be uploaded because it is empty.
 
