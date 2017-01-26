@@ -2,4 +2,4 @@
 
 following Labs are conducted for this course.
 
-1. Lab1
+1. 
