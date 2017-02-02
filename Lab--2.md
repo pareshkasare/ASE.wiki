@@ -24,3 +24,5 @@ Register page:
 
 ![register](https://github.com/pareshkasare/ASE/blob/master/Lab2/Documentation/register_new.png)
 
+
+Now that we have wireframes ready, starting with the coding as per the required details
