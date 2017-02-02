@@ -48,3 +48,13 @@ Following are the screenshots of functionalities created.
 
 ![home initial](https://github.com/pareshkasare/ASE/blob/master/Lab2/Documentation/home_initial.JPG)
 
+* As we can see initially all fields are black and we have centered the map with Kansas City, MO as the center. Now, we will add add first location.
+
+![auto1](https://github.com/pareshkasare/ASE/blob/master/Lab2/Documentation/autocomplete1.JPG)
+
+*  Now, select destination, we choose UMKC.
+
+![home2](https://github.com/pareshkasare/ASE/blob/master/Lab2/Documentation/autocomplete2.JPG)
+
+
+
