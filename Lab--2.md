@@ -25,4 +25,26 @@ Register page:
 ![register](https://github.com/pareshkasare/ASE/blob/master/Lab2/Documentation/register_new.png)
 
 
-Now that we have wireframes ready, starting with the coding as per the required details
+Now that we have wireframes ready, starting with the coding as per the requirements.
+First, an HTML5 layout is created for all the pages and then app.js file was created so that all the angular js code can be combined under 1 app name i.e. app and different controllers and directives are user.
+
+Following are the screenshots of functionalities created.
+
+* Lookup address using google places API and use the data for directions and weather information between two different places.
+
+* First when index.html file loads up it is just an overview of the application, it is designed using bootstrap basic template.
+
+![index](https://github.com/pareshkasare/ASE/blob/master/Lab2/Documentation/index.JPG)
+
+* Now, we can either register or login using the menu at the top right side corner.We will register first.
+
+![register](https://github.com/pareshkasare/ASE/blob/master/Lab2/Documentation/register.JPG)
+
+* After registration, Angular JS will redirect user to login page as shown below.
+
+![login](https://github.com/pareshkasare/ASE/blob/master/Lab2/Documentation/login.JPG)
+
+* We use same credentials and now, we log in to go to homepage. Local storage is first checked for the username and password presence if not alert is given.
+
+![home initial](https://github.com/pareshkasare/ASE/blob/master/Lab2/Documentation/home_initial.JPG)
+
