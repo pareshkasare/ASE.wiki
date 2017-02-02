@@ -56,5 +56,11 @@ Following are the screenshots of functionalities created.
 
 ![home2](https://github.com/pareshkasare/ASE/blob/master/Lab2/Documentation/autocomplete2.JPG)
 
+* We can now, press get directions or Show weather button, for both of these buttons separate controller is present and direction is shown on the map, while temperature appears against each text box using $scope to set text of element bound using ng-bind. Let's get the directions first.
 
+![direction](https://github.com/pareshkasare/ASE/blob/master/Lab2/Documentation/get_direction.JPG)
+
+* Now, we can see temperature appears against each place's boxes.
+
+![places](https://github.com/pareshkasare/ASE/blob/master/Lab2/Documentation/get_direction2.jpg)
 
