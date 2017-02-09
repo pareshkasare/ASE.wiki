@@ -4,4 +4,4 @@ following Labs are conducted for this course.
 
 1. [Lab1](https://github.com/pareshkasare/ASE/wiki/Lab--1)
 2. [Lab2](https://github.com/pareshkasare/ASE/wiki/Lab--2)
-3.[Lab3](https://github.com/pareshkasare/ASE/wiki/Lab-3)
+3. [Lab3](https://github.com/pareshkasare/ASE/wiki/Lab-3)
