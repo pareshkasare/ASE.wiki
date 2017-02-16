@@ -59,6 +59,10 @@ We can see that Text is formatted accordingly for user readability, only confide
 
 ![](https://github.com/pareshkasare/ASE/blob/master/Lab4/Documentation/Screenshot_20170215-231529.png)
 
+One more example:
+
+![](https://github.com/pareshkasare/ASE/blob/master/Lab4/Documentation/Screenshot_20170216-000030.png)
+
 On Logout, user is sent on login page here, if user presses back then app is exited as we clear the stack of the app history activities.
 
 ![](https://github.com/pareshkasare/ASE/blob/master/Lab4/Documentation/Screenshot_20170215-231611.png)
