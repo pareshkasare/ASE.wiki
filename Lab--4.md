@@ -35,6 +35,10 @@ Using admin credentials created on registration activity:
 
 ![](https://github.com/pareshkasare/ASE/blob/master/Lab4/Documentation/Screenshot_20170215-225941.png)
 
+Required username error:
+
+![](https://github.com/pareshkasare/ASE/blob/master/Lab4/Documentation/Screenshot_20170215-232302.png)
+
 Incorrect Password error:
 
 ![](https://github.com/pareshkasare/ASE/blob/master/Lab4/Documentation/Screenshot_20170215-225945.png)
