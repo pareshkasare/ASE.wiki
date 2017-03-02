@@ -78,4 +78,3 @@ we can change the video and go back to next video.
 
 ![](https://github.com/pareshkasare/ASE/blob/master/Lab6/Documentation/Screenshot_20170301-165320.png)
 
-https://github.com/pareshkasare/ASE/blob/master/Lab6/Documentation/Screenshot_20170301-165320.png
