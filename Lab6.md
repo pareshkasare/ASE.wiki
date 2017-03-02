@@ -11,7 +11,45 @@ Android watch App:
 To create a standalone android app we will be implementing a maps application which will give user its current location.
 Consider a user going for a walk and would like to know where he is at this moment, then this app can give precise location of the user based on GPS location of the phone.
 
+We will test the application in the emulator.
+When Application is started we can see it does not have access to location.
+
+![](https://github.com/pareshkasare/ASE/blob/master/Lab6/Documentation/Capture.PNG)
+
+Application is not installed and we can see if there are any permissions.
+
+![](https://github.com/pareshkasare/ASE/blob/master/Lab6/Documentation/Capture2.PNG)
+![](https://github.com/pareshkasare/ASE/blob/master/Lab6/Documentation/Capture3.PNG)
+![](https://github.com/pareshkasare/ASE/blob/master/Lab6/Documentation/Capture4.PNG)
+
+Here we can see that application is not given access to loaction.
+![](https://github.com/pareshkasare/ASE/blob/master/Lab6/Documentation/Capture5.PNG)
+
+Now, we run the application and we get an alert message that app needs location access.
+
+![](https://github.com/pareshkasare/ASE/blob/master/Lab6/Documentation/Capture6.PNG)
+
+After pressing OK, app loads the marker at Lat= 0 and Lang = 0 position.
+
+![](https://github.com/pareshkasare/ASE/blob/master/Lab6/Documentation/Capture7.PNG)
+
+Now, user has turned on location service. we can see that on the home screen and also we see what is setup in emulator.
+
+![](https://github.com/pareshkasare/ASE/blob/master/Lab6/Documentation/Capture8.PNG)
+![](https://github.com/pareshkasare/ASE/blob/master/Lab6/Documentation/Capture9.PNG)
+![](https://github.com/pareshkasare/ASE/blob/master/Lab6/Documentation/Capture10.PNG)
+
+
+Now, app will not throw alert but directly place marker on current GPS location.
+
+![](https://github.com/pareshkasare/ASE/blob/master/Lab6/Documentation/Capture11.PNG)
+
+User can zoom in to check if he is on track with his routine walk route.
+
+![](https://github.com/pareshkasare/ASE/blob/master/Lab6/Documentation/Capture13.PNG)
+
 Cardboard App:
+
 In this part we will be creating a video player for the videos shot in 360 degreee view but in MONO format instead of over-under format. Here we see entire video in panaromic form if it is played by a normal video player but in VrView widget player plays this video providing user a 360 degree view and it tracks the head movement.
 
 To give a demo of this player with head tracking and spatial audio, we have added Gvr engine which changes audio intensity and orientation based on the head movement of the user. 
