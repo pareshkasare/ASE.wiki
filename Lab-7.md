@@ -67,3 +67,4 @@ Testing using karma and Jasmine:
 Here, we will prepare a config file to test the application.
 
 Here is the output of the test cases run for the application.
+![](https://github.com/pareshkasare/ASE/blob/master/lab7/Documentation/Capture9.PNG)
